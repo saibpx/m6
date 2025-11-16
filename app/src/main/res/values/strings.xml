@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Project6</string>
+    <string-array name="times_of_day">
+        <item>MORNING</item>
+        <item>AFTERNOON</item>
+        <item>EVENING</item>
+        <item>NIGHT</item>
+    </string-array>
+</resources>
